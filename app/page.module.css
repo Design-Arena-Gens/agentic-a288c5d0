@@ -1,0 +1,151 @@
+.main {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  color: #D8B25A;
+  margin-bottom: 3rem;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(216, 178, 90, 0.3);
+  position: sticky;
+  top: 2rem;
+}
+
+.form h2 {
+  font-size: 1.5rem;
+  color: #D8B25A;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #CFC7B6;
+  font-size: 0.95rem;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(216, 178, 90, 0.3);
+  border-radius: 6px;
+  color: #F4F1E8;
+  font-family: 'Cairo', 'Amiri', Arial, sans-serif;
+  font-size: 0.95rem;
+  direction: rtl;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: #D8B25A;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.downloadBtn {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #D8B25A 0%, #C9A34A 100%);
+  border: none;
+  border-radius: 8px;
+  color: #081A2B;
+  font-family: 'Cairo', Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.downloadBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(216, 178, 90, 0.4);
+}
+
+.downloadBtn:active {
+  transform: translateY(0);
+}
+
+.preview {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(216, 178, 90, 0.2);
+}
+
+.preview h2 {
+  font-size: 1.5rem;
+  color: #D8B25A;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.certificateContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.certificateContainer svg {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 1200px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .form {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .pageTitle {
+    font-size: 2rem;
+  }
+
+  .main {
+    padding: 1rem;
+  }
+
+  .form,
+  .preview {
+    padding: 1.5rem;
+  }
+}
